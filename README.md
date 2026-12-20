@@ -117,22 +117,50 @@ Violin: followers vs sentiment
 <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/b4ec796e-f7dc-488b-b7f9-4ae5bdc266be" />
 
 
+**Final Insights should include the following analysis**
+* Content Performance
+
+#### 1. Which post types have the highest engagement?
+* **Image posts** lead marginally with an average engagement score of **16,213.21**.
+* This is followed closely by **text posts** (**16,140.33**) and **video posts** (**16,137.42**).
+* **Reels** follow slightly behind with an average score of **15,992.30**.
+* *Takeaway:* Overall engagement across formats is extremely balanced, suggesting that no single post type dominates and a multi-format content strategy remains highly viable.
+
+#### 2. What is the best-performing content category?
+* When evaluating overall interactions (weighted as `likes * 1 + comments * 2 + shares * 3`), **Music** is the top-performing category with an average engagement score of **16,395.44**.
+* **Food** is the second best with **16,255.68**, which also leads the dataset in pure average likes (**10,225.52**).
+* **Tech** ranks third with **16,210.78**.
+* *Takeaway:* Music, Food, and Tech content generate the strongest audience participation, whereas **Fashion** trails slightly with the lowest average engagement (**15,852.01**).
+
+#### 3. Which countries have the highest average engagement rate?
+* **Brazil** leads with the highest average engagement rate of **1.54%**.
+* **Australia** follows in second place with an average engagement rate of **1.32%**.
+* **France** ranks third with an average engagement rate of **1.15%**.
+* *Takeaway:* South American, Oceanian, and European audiences in our dataset tend to interact more heavily relative to their reach, while North American audiences (USA at **0.58%**) have a lower relative engagement rate.
+
+**Behavioral Insights**
+* Best time of day for impressions
+* Device type impact on watch time
 
 
+#### 1. Best Time of Day for Impressions
+Dataset Observation: The timestamp records in the posted_at column are date-only formats (defaulting to midnight 00:00:00). As a result, the hours are clustered at index 0 (midnight) with an average of 50,013.73 impressions. Granular, hour-by-hour posting trends cannot be determined from this dataset.
+
+#### 2. Device Type Impact on Watch Time
+Mobile Dominance: Users on mobile devices spend the most time watching content, leading with an average of 4,087.83 seconds (~68.1 minutes).
+Tablets vs. Desktops: Tablet users watch an average of 3,979.74 seconds, while desktop users average 3,974.79 seconds.
 
 
+**Sentiment Insights**
+#### 1. Which sentiment category performs the best overall?
+Negative sentiment posts actually perform the best overall, yielding the highest average engagement score of 16,262.21, followed closely by positive sentiment posts (16,156.62).
+Neutral sentiment posts perform the lowest on average, with an engagement score of 15,969.70.
+Takeaway: Strong emotional triggers (both negative and positive) drive higher general interaction scores compared to neutral, objective content.
 
-
-
- 
-
-
-
-
-
-
-
- 
+#### 2. What is the audience's behavior toward negative and neutral sentiment posts?
+Likes & Shares: Audience members like and share negative posts at a higher rate. Negative posts average 10,208.10 likes and 1,007.31 shares, whereas neutral posts get fewer likes (9,923.19) and shares (996.57).
+Comments: Neutral posts generate slightly higher commentary on average, with 1,528.40 comments compared to 1,516.09 for negative posts.
+Watch Time: Audiences hold their attention longer on negative posts (4,054.64 seconds) compared to neutral posts (4,031.82 seconds).
 
 
 ## Conclusion
